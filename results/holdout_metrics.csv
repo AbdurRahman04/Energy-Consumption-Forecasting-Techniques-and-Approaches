@@ -1,0 +1,7 @@
+key,model,mae,rmse
+persistence,Persistence,0.21981592,0.40046675
+linear,Linear regression,0.19163678,0.31356093
+svd,SVD regression,0.19764231,0.31842841
+normal,Calendar and appliances MLP,0.23106399,0.38118189
+autoregressive,Autoregressive MLP,0.21647626,0.34741725
+hybrid,Hybrid MLP,0.18634472,0.33476003
